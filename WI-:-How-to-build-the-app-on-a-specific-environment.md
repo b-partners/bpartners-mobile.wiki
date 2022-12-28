@@ -2,7 +2,7 @@ Here we are going to see how to build the app on a specific environment.
 
 # Requirements
 ### 1 - SSM Variables 
-First, make sure that the following variables are correctly set in AWS SSM Parameter Store (the '$Env' value will be according to the environment) : 
+First, make sure that the following variables are correctly set in AWS SSM Parameter Store (the '$Env' value will be according to the environment): 
 * API_URL in /bpartners/mobile/${Env}/API_URL
 * SUCCESS_URL in /bpartners/mobile/${Env}/SUCCESS_URL
 * FAILURE_URL in /bpartners/mobile/${Env}/FAILURE_URL
@@ -15,7 +15,7 @@ First, make sure that the following variables are correctly set in AWS SSM Param
 * TOKEN_ENDPOINT in /bpartners/mobile/TOKEN_ENDPOINT
 
 ### 2 - GITHUB secrets
-Then you should also have the following parameters to be set in GitHub secrets : 
+Then you should also have the following parameters to be set in GitHub secrets: 
 * AWS_ACCESS_KEY_ID
 * AWS_SECRET_ACCESS_KEY
 * AWS_REGION
@@ -29,7 +29,7 @@ Then you should also have the following parameters to be set in GitHub secrets :
 
 # Build the app
 Once you finish the previous steps, go to actions > deploy, click on Run workflow, choose the OS and the environment: 
-1. OS : you can choose between Android or iOS (it is required)
+1. OS: you can choose between Android or iOS (it is required)
 
 ![image](https://user-images.githubusercontent.com/98632897/209811773-a560e09b-d180-4c1f-b4c1-fb16362e8991.png)
 
@@ -39,7 +39,7 @@ Once you finish the previous steps, go to actions > deploy, click on Run workflo
 
 
 # Outputs
-Once the workflow successfully finished, you can get your app from AWS S3, in : 
+Once the workflow successfully finished, you can get your app from AWS S3, in: 
 * mobile.bpartners/android/debug-bundle/ for the bundle app (.aab) built from dev
 * mobile.bpartners/android/debug-apk/ for the the apk built (.apk) from dev
 * mobile.bpartners/android/preprod-bundle for the bundle app (.aab) built from preprod
