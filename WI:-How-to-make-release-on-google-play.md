@@ -22,7 +22,7 @@ Now that you are on the google play console dashboard of our Bpartners project:
 
 > * Then, review release
 
-After that, you have to wait for the version to be released :)
+After that, you have to wait for the version to be released :) 
 
 
 
