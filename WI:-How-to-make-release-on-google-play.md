@@ -8,10 +8,10 @@ Requirements:
 > You must have the .aab file
 
 Now that you are on the google play console dashboard of our Bpartners project:
-> Click on the left side bar menu `Production`
-> Click on edit release on the top at the right
-> Drop the bundle
-> Review release
+> * Click on the left side bar menu `Production`
+> * Click on edit release on the top at the right
+> * Drop the bundle
+> * Review release
 
 After that, you have to wait for the version to be released :)
 
