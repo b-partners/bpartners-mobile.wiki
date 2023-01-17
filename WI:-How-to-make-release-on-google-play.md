@@ -4,8 +4,8 @@ If you don't have yet here is the link on how to build it on a specific environm
 **Note that the deployed version must be a **higher verison** than the previous one.**
 
 Requirements:
-> You must have access to the google play console account
-> You must have the .aab file
+> * You must have access to the google play console account
+> * You must have the .aab file
 
 Now that you are on the google play console dashboard of our Bpartners project:
 > * Click on the left side bar menu `Production`
