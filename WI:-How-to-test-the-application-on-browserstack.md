@@ -1,4 +1,4 @@
-* First, you have to have access to the browserstack account of our team. 
+* First, you must have access to the browserstack account of our team. 
 * Then you go on the app live section on the navbar, then you just select which app you want to test and select the device you want to install the app in. 
 * Then after the app installed, you can simulate it and test the features yourself. 
 
