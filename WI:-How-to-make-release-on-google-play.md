@@ -9,9 +9,18 @@ Requirements:
 
 Now that you are on the google play console dashboard of our Bpartners project:
 > * Click on the left side bar menu `Production`
+
+![image](https://user-images.githubusercontent.com/99045924/212844076-acbce4f4-e68d-496c-93b4-8963652599f7.png)
+
 > * Click on edit release on the top at the right
+
+![image](https://user-images.githubusercontent.com/99045924/212844182-0dec2ade-aff8-4336-9e77-7704f2ed053d.png)
+
 > * Drop the bundle
-> * Review release
+
+![image](https://user-images.githubusercontent.com/99045924/212844281-4bdebf4a-3055-4fc9-a62a-a8f652996097.png)
+
+> * Then, review release
 
 After that, you have to wait for the version to be released :)
 
