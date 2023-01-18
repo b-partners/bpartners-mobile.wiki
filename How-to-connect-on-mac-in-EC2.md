@@ -12,9 +12,9 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 - Change the region to eu-west-1
 - Navigate through EC2
 - Click on instance
-- Select the instance and click on change actions
-- Start it then change state
-- Go back to the instance
+- Select the instance 
+- Click on instance state
+- Start instance
 - Navigate through the S3 and download the keypair in `infra-bpartners` bucket
 - Put the keypair in your working directory, make sure you are inside the directory before running the command below
 - Create ssh tunnel to the VNC port using this command: 
