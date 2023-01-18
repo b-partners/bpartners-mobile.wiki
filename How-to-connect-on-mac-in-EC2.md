@@ -27,22 +27,20 @@ ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-24
 ```
 
 - Use VNC Client to connect to localhost
-     > If you are a linux user, you can download remmina
-     > If you are a window user, watch for RealVNC
-     > If you are mac user, macOS has a built-in VNC client.
+       > If you are a linux user, you can download remmina
+       > If you are a window user, watch for RealVNC
+       > If you are mac user, macOS has a built-in VNC client.
 
 - When you get inside the client, click on new connection profile then choose VNC as protocol
 
 - The GUI launches. Connect to the remote session of the Mac instance using:
 
-> * the password stored in ssm parameter: '/bpartners/macVirtual/password'
-> * the username stored in ssm parameter: '/bpartners/macVirtual/username'
+       > * the password stored in ssm parameter: '/bpartners/macVirtual/password'
+       > * the username stored in ssm parameter: '/bpartners/macVirtual/username'
+       > * Finaritra's credentials:  'bpartners/macVirtual/user/Finaritra'
+       > * Maholy's credentials: 'bpartners/macVirtual/user/Maholy'
 
-# MOBILE DEVELOPER CREDENTIALS:
 
-> * Finaritra's credentials:  'bpartners/macVirtual/user/Finaritra'
-> * Maholy's credentials: 'bpartners/macVirtual/user/Maholy'
-
-- **DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
+# **DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
 
 ***
