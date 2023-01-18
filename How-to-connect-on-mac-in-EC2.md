@@ -22,7 +22,7 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 
 ```sh
 
-ssh -i "eu-west-1-ec2-mac1-keypair.cer" -L 5900:localhost:5900 ec2-user@ec2-3-248-183-27.eu-west-1.compute.amazonaws.com
+ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-248-183-27.eu-west-1.compute.amazonaws.com
 
 ```
 - Use VNC Client to connect to localhost
