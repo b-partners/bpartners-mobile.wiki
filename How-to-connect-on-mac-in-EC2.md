@@ -40,6 +40,6 @@ ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-24
         * Maholy's credentials: 'bpartners/macVirtual/user/Maholy'
 
 
-# **DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
+**DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
 
 ***
