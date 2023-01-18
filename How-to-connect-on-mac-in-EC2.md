@@ -15,9 +15,21 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 - Select the instance 
 - Click on instance state
 - Start instance
+- Go back to the instance and click on it
+- Click on connect and copy the ssh link
 - Navigate through the S3 and download the keypair in `infra-bpartners` bucket
 - Put the keypair in your working directory, make sure you are inside the directory before running the command below
-- Create ssh tunnel to the VNC port using this command: 
+- Create ssh tunnel to the VNC port using the url you copied before:
+
+Add this option to the link
+
+```sh
+
+   -L 5900:localhost:5900 
+
+``` 
+
+The link should look like this 
 
 ```sh
 
