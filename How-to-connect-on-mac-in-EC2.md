@@ -5,9 +5,9 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 * You must have the access to the AWS Console of Bpartners
 
 ***
+
 2.  STEPS ✨
 
-***
 - Connect to the AWS Console
 - Change the region to eu-west-1
 - Navigate through EC2
@@ -33,3 +33,6 @@ ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-24
 - When you get in the client, click on new connection profile, choose VNC as protocol
 
 -  The GUI of the macOS launches. Connect to the remote session of the Mac instance as ec2-user using the password stocked in ssm parameter: '/bpartners/macVirtual/password'
+
+
+***
