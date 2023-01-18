@@ -1,12 +1,12 @@
 _To connect to the virtual machine on EC2, please follow this steps:_
 
 ***
-1. REQUIREMENTS ✨
+ ### 1. REQUIREMENTS ✨
 * You must have the access to the AWS Console of Bpartners
 
 ***
 
-2.  STEPS ✨
+ ### 2.  STEPS ✨
 
 - Connect to the AWS Console
 - Change the region to eu-west-1
