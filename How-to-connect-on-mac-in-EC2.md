@@ -1,0 +1,1 @@
+# Please follow this steps to connect on the mac
