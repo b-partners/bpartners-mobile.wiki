@@ -58,7 +58,7 @@ ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-24
         * the password stored in ssm parameter: '/bpartners/macVirtual/password'
         * the username stored in ssm parameter: '/bpartners/macVirtual/username'
 
-**_Note_: If Ireland is saturated, connect to Virginia, the steps remain the same. Just change the region to `us-east-1` **
+_Note_: If Ireland is saturated, connect to Virginia, the steps remain the same. Just change the region to `us-east-1` 
 
 **DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
 
