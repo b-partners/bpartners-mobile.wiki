@@ -20,6 +20,14 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 - Click on ssh client and copy the ssh link
 - Navigate through the S3 and download the keypair in `infra-bpartners` bucket
 - Put the keypair in your working directory, make sure you are inside the directory before running the command below
+- run this command to change the permission of the keypair file: 
+
+```sh
+
+   chmod 400 'keypair_file.pem'
+
+``` 
+
 - Create ssh tunnel to the VNC port using the url you copied before:
 
 Add this option to the link
