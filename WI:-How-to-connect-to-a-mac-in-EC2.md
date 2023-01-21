@@ -60,6 +60,6 @@ ssh -i "eu-west-1-ec2-mac1-keypair.pem" -L 5900:localhost:5900 ec2-user@ec2-3-24
 
 _Note_: If Ireland is saturated, connect to Virginia, the steps remain the same. Just change the region to `us-east-1` 
 
-**DON'T FORGET TO SHUTDOWN THE MACHINE AFTER YOU FINISHED USING IT**
+**DON'T FORGET TO STOP THE INSTANCE AFTER USE**
 
 ***
