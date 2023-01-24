@@ -8,6 +8,8 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 
  ### 2.  STEPS ✨
 
+#### Start the Mac instance and get connection instruction
+
 - Connect to the AWS Console
 - Change the region to eu-west-1
 - Navigate through EC2
@@ -18,7 +20,9 @@ _To connect to the virtual machine on EC2, please follow this steps:_
 - Go back to the instance and click on it
 - Click on connect
 - Click on ssh client and copy the ssh link
-- Navigate through the S3 and download the keypair in `infra-bpartners` bucket
+
+#### If you still haven't downloaded the keypair yet do the following, otherwise skip these 3 steps
+- Navigate through the S3 and download the keypair stored in `infra-bpartners` bucket
 - Put the keypair in your working directory, make sure you are inside the directory before running the command below
 - run this command to change the permission of the keypair file: 
 
@@ -27,6 +31,7 @@ _To connect to the virtual machine on EC2, please follow this steps:_
    chmod 400 'keypair_file.pem'
 
 ``` 
+#### Connect to the Mac instance
 
 - Create ssh tunnel to the VNC port using the url you copied before:
 
