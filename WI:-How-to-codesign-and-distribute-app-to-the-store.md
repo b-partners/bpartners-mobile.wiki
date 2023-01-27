@@ -36,9 +36,9 @@ bundle id: app.bpartners
 > - Download the provisionning profile to the machine
 
 ### 6. XCODE SIGNING:
-> - Open the project using xcode
+> - Open the project using xcode (bpartners-mobile/ios)
 > - Select the root project directory, click on target and go to the Signing and Capabilities tab.
-> - Automaticaly signing
+> - Automatically signing
 
 ### 7. App store connect:
 > - Log in to app store connect
@@ -48,15 +48,14 @@ bundle id: app.bpartners
 
 ### 7. Upload the app using xcode: 
 
-**Note: App icons should not be transparent or contain alpha channel, Check if the AppIcons in bpartners-mobile/ios/BpartnersMobile/Image.xcassets are not transparent or contain alpha channel**
+** Note: App icons should not be transparent or contain alpha channel, Check if the AppIcons in bpartners-mobile/ios/BpartnersMobile/Image.xcassets are not transparent or contain alpha channel **
 
 > - Product -> Destination -> any ios device
 > - From the top menu, go to Product > Archive.
-> - This will open a dialog box displaying all the archives that you’ve created in the past.
 > - Select the recent build that you want to upload to App Store Connect, and click on Distribute App.
 > - Manually sign in, select the valid certificate and provisioning profile.
 
-**Note: Certificate, app id, provisionning profile are still valid, you can just download the provisionning profile and add the keychain in your keychain list,you can sign immediately the app and distribute it to the store. **
+** Note: Certificate, app id, provisionning profile are still valid, you can just download the provisionning profile and add the keychain in your keychain list,you can sign immediately the app and distribute it to the store. **
 
 
 
