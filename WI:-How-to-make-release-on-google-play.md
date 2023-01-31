@@ -6,8 +6,11 @@ To make a release on google play, considering you already have a binary to uploa
 Requirements:
 > * You must have access to the google play console account, you can get it from aws ssm:
 
+```sh
 /bpartners/dev/google-play/email
 /bpartners/dev/google-play/password
+
+``` 
 
 > * You must have the .aab file
 
