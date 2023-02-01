@@ -16,5 +16,6 @@
 * cd ios 
 * rm -rf Pods build Podfile.lock
 * pod install
+* npm run ios
 * npm run build:ios:debug:e2e
 * npm run test:ios:debug:e2e
