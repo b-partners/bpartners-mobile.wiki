@@ -45,4 +45,4 @@ Once you finish the previous steps, go to actions > deploy, click on Run workflo
 
 # Outputs
 Once the workflow successfully finished, you can get your app from AWS S3, in: 
-* mobile.bpartners/android/
+* mobile-bpartners/android/
