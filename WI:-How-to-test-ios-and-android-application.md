@@ -4,6 +4,8 @@
 
 * You also need the CI_ACCESS_TOKEN to run the tests
 
+* Make sure that your simulator's langage is French
+
  ### 2. **ANDROID e2e test** ✨: 
 * Install dependencies
 * cd android && ./gradlew clean
