@@ -7,13 +7,14 @@ Requirements:
 > * You must have access to the google play console account, you can get it from aws ssm:
 
 ```sh
+Link to [google play console]( https://play.google.com/console/u/1/accept-terms)
 /bpartners/dev/google-play/email
 /bpartners/dev/google-play/password
 ``` 
 
 > * You must have the .aab file
 
-Link to [google play console]( https://play.google.com/console/u/1/accept-terms)
+> * Click on the project Bpartners
 
 Now that you are on the google play console dashboard of our Bpartners project:
 > * Click on the left side bar menu `Production`
