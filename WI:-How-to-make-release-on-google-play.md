@@ -1,7 +1,7 @@
 To make a release on google play, considering you already have a binary to upload.
 ( If you don't have yet, here is the link on how to build it on a specific environment: [How to build a binary ](https://github.com/b-partners/bpartners-mobile/wiki/WI-:-How-to-build-the-app-on-a-specific-environment) )
 
-**Note that the deployed version must be a **higher verison** than the previous one.**
+**Note that the deployed version must be a **higher version** than the previous one.**
 
 Requirements:
 > * You must have access to the google play console account, you can get it from aws ssm:
