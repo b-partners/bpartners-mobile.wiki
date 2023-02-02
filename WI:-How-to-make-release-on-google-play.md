@@ -9,10 +9,11 @@ Requirements:
 ```sh
 /bpartners/dev/google-play/email
 /bpartners/dev/google-play/password
-
 ``` 
 
 > * You must have the .aab file
+
+Link to [google play console]( https://play.google.com/console/u/1/accept-terms)
 
 Now that you are on the google play console dashboard of our Bpartners project:
 > * Click on the left side bar menu `Production`
