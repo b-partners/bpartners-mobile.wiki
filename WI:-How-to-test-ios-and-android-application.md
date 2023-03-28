@@ -1,14 +1,14 @@
 # 1. Setting up the environment
 > If you encounter any issues after running the following command, head up to [Detox official documentation](https://wix.github.io/Detox/docs/introduction/getting-started/#2-macos-only-applesimutils)
 
-## Detox Prerequisites
-### 1. Command Line Tools (`detox-cli`)
+## 1.1. Detox Prerequisites
+### Command Line Tools (`detox-cli`)
 ```
 npm install detox-cli --global
 ```
 On the other hand, if you are fine with running Detox commands with `npx detox ...`, you may skip installing `detox-cli`.
 
-### 2. [MacOS Only] `applesimutils`
+### [MacOS Only] `applesimutils`
 
 This tool is **required** by Detox to work with iOS simulators. The recommended way to install [`applesimutils`](https://github.com/wix/AppleSimulatorUtils) is via [Homebrew](https://brew.sh):
 
