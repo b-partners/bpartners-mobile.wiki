@@ -47,7 +47,7 @@ npm run build:android:debug:e2e
 ```
 npm run test:android:debug:e2e
 ```
-## 2.2. IOS e2e test ✨: 
+## 2.3. IOS e2e test ✨: 
 
 **Build the app for testing**
 ```
