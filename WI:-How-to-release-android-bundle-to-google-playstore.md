@@ -25,5 +25,6 @@ If you don't have the credentials, please contact the admin to obtain access.
    - Go to the **Google Play Console** page and select Bpartners app.
    - In the **Release** section, select **Production**, then click **Create new release**.
    - Upload your bundle (`.aab`), submit it, and wait for the review.
+You can see details [here](https://github.com/b-partners/bpartners-mobile/wiki/WI%3A-How-to-make-release-on-google-play)
 
 __Once you send it for review, don’t forget to check the console. When the status changes to 'Ready to Publish,' you need to upload these changes manually. Only then will the application be updated in Google Play.__
