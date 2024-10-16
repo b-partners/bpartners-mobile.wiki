@@ -1,5 +1,3 @@
-# Application Release Process on Google Play Store
-
 ## Prerequisites
 
 Before starting, ensure you have access to the following accounts:
